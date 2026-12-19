@@ -14,7 +14,9 @@ Planeje leitura silenciosa perto da luz natural e atividades coletivas separadas
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2343/actions).
 
